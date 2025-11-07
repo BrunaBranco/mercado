@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Bruna\\TesteMercado livre\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\services\\distribuidores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\services\\distribuidores.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\services\\servicoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\services\\servicoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\services\\servicocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\services\\servicocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\services\\iservicovendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\services\\iservicovendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\services\\iservicoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\services\\iservicoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\services\\iservicocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\services\\iservicocategoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\models\\atributoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\models\\atributoproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\models\\categoria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\controllers\\produtoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\models\\vendedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\data\\vendedores.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\data\\vendedores.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\data\\produtos.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\data\\produtos.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\data\\categorias.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\data\\categorias.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\run.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\run.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|c:\\bruna\\testemercado livre\\testemercado livre\\models\\respostadetalhesproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{347396B7-1C24-4D52-B312-EE66AC3FBCF6}|TesteMercado livre\\TesteMercado livre.csproj|solutionrelative:testemercado livre\\models\\respostadetalhesproduto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 17,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Categoria.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\Categoria.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Models\\Categoria.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\Categoria.cs",
+              "RelativeToolTip": "TesteMercado livre\\Models\\Categoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:11:45.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IServicoProduto.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\IServicoProduto.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Services\\IServicoProduto.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\IServicoProduto.cs",
+              "RelativeToolTip": "TesteMercado livre\\Services\\IServicoProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:13:40.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IServicoVendedor.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\IServicoVendedor.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Services\\IServicoVendedor.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\IServicoVendedor.cs",
+              "RelativeToolTip": "TesteMercado livre\\Services\\IServicoVendedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:13:44.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServicoCategoria.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\ServicoCategoria.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Services\\ServicoCategoria.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\ServicoCategoria.cs",
+              "RelativeToolTip": "TesteMercado livre\\Services\\ServicoCategoria.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAwCcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:13:24.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServicoProduto.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\ServicoProduto.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Services\\ServicoProduto.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\ServicoProduto.cs",
+              "RelativeToolTip": "TesteMercado livre\\Services\\ServicoProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:13:57.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Distribuidores.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\Distribuidores.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Services\\Distribuidores.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\Distribuidores.cs",
+              "RelativeToolTip": "TesteMercado livre\\Services\\Distribuidores.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:14:00.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Program.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Program.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Program.cs",
+              "RelativeToolTip": "TesteMercado livre\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:19:09.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IServicoCategoria.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\IServicoCategoria.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Services\\IServicoCategoria.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Services\\IServicoCategoria.cs",
+              "RelativeToolTip": "TesteMercado livre\\Services\\IServicoCategoria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:44:38.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\README.md",
+              "RelativeDocumentMoniker": "TesteMercado livre\\README.md",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\README.md",
+              "RelativeToolTip": "TesteMercado livre\\README.md",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBsAAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-09-28T17:15:50.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AtributoProduto.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\AtributoProduto.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Models\\AtributoProduto.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\AtributoProduto.cs",
+              "RelativeToolTip": "TesteMercado livre\\Models\\AtributoProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:06:34.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProdutosController.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Controllers\\ProdutosController.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Controllers\\ProdutosController.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Controllers\\ProdutosController.cs",
+              "RelativeToolTip": "TesteMercado livre\\Controllers\\ProdutosController.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAswHkAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:14:42.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Vendedor.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\Vendedor.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Models\\Vendedor.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\Vendedor.cs",
+              "RelativeToolTip": "TesteMercado livre\\Models\\Vendedor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:13:05.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "vendedores.json",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Data\\vendedores.json",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Data\\vendedores.json",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Data\\vendedores.json",
+              "RelativeToolTip": "TesteMercado livre\\Data\\vendedores.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T17:28:28.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "produtos.json",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Data\\produtos.json",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Data\\produtos.json",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Data\\produtos.json",
+              "RelativeToolTip": "TesteMercado livre\\Data\\produtos.json",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T17:28:11.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Models\\Produto.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\Produto.cs",
+              "RelativeToolTip": "TesteMercado livre\\Models\\Produto.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAnwCcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:11:53.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "categorias.json",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Data\\categorias.json",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Data\\categorias.json",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Data\\categorias.json",
+              "RelativeToolTip": "TesteMercado livre\\Data\\categorias.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T17:27:33.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "run.md",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\run.md",
+              "RelativeDocumentMoniker": "TesteMercado livre\\run.md",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\run.md",
+              "RelativeToolTip": "TesteMercado livre\\run.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-09-28T17:14:59.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TesteMercado livre\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-28T17:19:27.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RespostaDetalhesProduto.cs",
+              "DocumentMoniker": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\RespostaDetalhesProduto.cs",
+              "RelativeDocumentMoniker": "TesteMercado livre\\Models\\RespostaDetalhesProduto.cs",
+              "ToolTip": "C:\\Bruna\\TesteMercado livre\\TesteMercado livre\\Models\\RespostaDetalhesProduto.cs",
+              "RelativeToolTip": "TesteMercado livre\\Models\\RespostaDetalhesProduto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T17:12:05.443Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

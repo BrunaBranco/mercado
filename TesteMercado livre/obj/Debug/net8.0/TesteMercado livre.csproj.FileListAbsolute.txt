@@ -1,0 +1,39 @@
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\appsettings.Development.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\appsettings.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\TesteMercado livre.staticwebassets.endpoints.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\TesteMercado livre.exe
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\TesteMercado livre.deps.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\TesteMercado livre.runtimeconfig.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\TesteMercado livre.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\TesteMercado livre.pdb
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.csproj.AssemblyReference.cache
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.AssemblyInfoInputs.cache
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.AssemblyInfo.cs
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.csproj.CoreCompileInputs.cache
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.MvcApplicationPartsAssemblyInfo.cs
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.MvcApplicationPartsAssemblyInfo.cache
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\scopedcss\bundle\TesteMercado livre.styles.css
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets.build.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets.development.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets\msbuild.TesteMercado livre.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets\msbuild.TesteMercado livre.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets\msbuild.build.TesteMercado livre.props
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.TesteMercado livre.props
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.TesteMercado livre.props
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMer.9E53146F.Up2Date
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\refint\TesteMercado livre.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.pdb
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\TesteMercado livre.genruntimeconfig.cache
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\ref\TesteMercado livre.dll
+C:\Bruna\TesteMercado livre\TesteMercado livre\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Data\categorias.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Data\produtos.json
+C:\Bruna\TesteMercado livre\TesteMercado livre\bin\Debug\net8.0\Data\vendedores.json

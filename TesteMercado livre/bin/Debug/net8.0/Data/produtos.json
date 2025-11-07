@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "3280981d-6405-4bed-b422-2feb752457e0",
+    "Titulo": "iPhone 15 Pro Max 256GB",
+    "Descricao": "O iPhone 15 Pro Max com chip A17 Pro, c\u00E2mera de 48MP e bateria que dura o dia todo.",
+    "Preco": 8999.99,
+    "PrecoOriginal": 9999.99,
+    "PorcentagemDesconto": 10,
+    "CategoriaId": "1",
+    "VendedorId": "1",
+    "Imagens": [
+      "https://example.com/iphone1.jpg",
+      "https://example.com/iphone2.jpg"
+    ],
+    "Estoque": 15,
+    "EhNovo": true,
+    "FreteGratis": true,
+    "Avaliacao": 4.8,
+    "QuantidadeAvaliacoes": 1250,
+    "Atributos": [
+      {
+        "Nome": "Cor",
+        "Valor": "Tit\u00E2nio Natural",
+        "Unidade": ""
+      },
+      {
+        "Nome": "Capacidade",
+        "Valor": "256",
+        "Unidade": "GB"
+      },
+      {
+        "Nome": "Tela",
+        "Valor": "6.7",
+        "Unidade": "polegadas"
+      }
+    ],
+    "Tags": [
+      "smartphone",
+      "apple",
+      "premium",
+      "5g"
+    ],
+    "DataCriacao": "2025-09-28T14:39:25.7621025-03:00",
+    "DataAtualizacao": "2025-09-28T14:39:25.7622886-03:00",
+    "Ativo": true
+  }
+]

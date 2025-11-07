@@ -1,0 +1,26 @@
+[
+  {
+    "Id": "1",
+    "Nome": "Celulares e Smartphones",
+    "Descricao": "Smartphones, acess\u00F3rios e telefones celulares",
+    "CategoriaPaiId": null,
+    "UrlImagem": "https://example.com/category-phones.jpg",
+    "Ativo": true
+  },
+  {
+    "Id": "2",
+    "Nome": "Eletr\u00F4nicos, \u00C1udio e V\u00EDdeo",
+    "Descricao": "Eletr\u00F4nicos, \u00E1udio, v\u00EDdeo e acess\u00F3rios",
+    "CategoriaPaiId": null,
+    "UrlImagem": "https://example.com/category-electronics.jpg",
+    "Ativo": true
+  },
+  {
+    "Id": "3",
+    "Nome": "Inform\u00E1tica",
+    "Descricao": "Computadores, notebooks, tablets e acess\u00F3rios",
+    "CategoriaPaiId": null,
+    "UrlImagem": "https://example.com/category-computers.jpg",
+    "Ativo": true
+  }
+]
